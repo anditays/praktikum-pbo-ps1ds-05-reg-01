@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul 11</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            background-color: #faf4e6;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 24px 12px;
+            line-height: 1.5;
+        }
+        .container { max-width: 820px; margin: 0 auto; }
+        section {
+            background: #fff;
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+        h1 { text-align: center; margin-top: 0; }
+        h2, h3 { margin-top: 0; }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
+        th { background: #f0e6cc; }
+
+        img { max-width: 100%; height: auto; border-radius: 8px; display: block; }
+        audio { width: 100%; }
+
+        .video-wrap { position: relative; width: 100%; padding-top: 56.25%; }
+        .video-wrap iframe {
+            position: absolute; top: 0; left: 0;
+            width: 100%; height: 100%; border: 0; border-radius: 8px;
+        }
+
+        .form-group { margin-bottom: 14px; }
+        .form-group label { display: block; margin-bottom: 4px; font-weight: bold; }
+        input[type="text"], input[type="password"], input[type="email"], select, textarea {
+            width: 100%; padding: 8px 10px; border: 1px solid #bbb;
+            border-radius: 6px; font-size: 14px; font-family: inherit;
+        }
+        input[readonly] { background: #f3f3f3; }
+        input:disabled { background: #e6e6e6; color: #777; }
+        fieldset { border: 1px solid #ccc; border-radius: 6px; margin-bottom: 14px; }
+        fieldset div { display: inline-block; margin-right: 16px; }
+        .form-actions { text-align: right; }
+        button {
+            padding: 8px 20px; border: none; border-radius: 6px;
+            font-size: 14px; cursor: pointer;
+        }
+        .btn-cancel { background: #ddd; }
+        .btn-submit { background: #2e7d32; color: #fff; }
+
+        ul { background-color: #ffd9cc; margin: 10px 5px; padding: 8px 8px 8px 20px; list-style-position: inside; }
+        ol { background-color: #d6ecf7; padding: 8px 8px 12px 20px; list-style-position: inside; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <section>
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h6>Heading 6</h6>
+        <a href="https://www.google.co.id" target="_blank">Visit Google</a>
+    </section>
+
+    <section>
+        <h3>Tabel</h3>
+        <table>
+            <tr>
+                <th>Nama Lengkap</th>
+                <th>Kota Kelahiran</th>
+                <th>Age</th>
+            </tr>
+            <tr>
+                <td>Andita</td>
+                <td>Purwokerto</td>
+                <td>21</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h3>Gambar</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Pitstone-windmill.600px.jpg" alt="Pitstone Windmill" style="width: 40%; height: auto;">
+    </section>
+
+    <section>
+        <h3>Audio</h3>
+        <audio controls>
+            <source src="lagu.mp3" type="audio/mpeg">
+            Browser kamu tidak mendukung tag audio.
+        </audio>
+    </section>
+
+   <section>
+    <h3>Video</h3>
+    <a href="https://www.youtube.com/watch?v=E_d9dKP134E" target="_blank" class="video-thumb">
+        <img src="https://img.youtube.com/vi/E_d9dKP134E/hqdefault.jpg" alt="Thumbnail video YouTube">
+        <span class="play-btn">&#9654;</span>
+    </a>
+    <p>Klik gambar untuk menonton di YouTube.</p>
+    </section>
+
+    <section>
+        <h1>Formulir Pendaftaran Praktikan</h1>
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="nama_id">Nama:</label>
+                <input type="text" name="nama_input" id="nama_id" placeholder="Input Nama" value="Praktikan" readonly>
+            </div>
+            <div class="form-group">
+                <label for="uname_id">Username:</label>
+                <input type="text" name="uname_input" id="uname_id" placeholder="Input Username" value="Praktikum" disabled>
+            </div>
+            <div class="form-group">
+                <label for="password_id">Password:</label>
+                <input type="password" name="password_input" id="password_id" placeholder="Input Password">
+            </div>
+            <div class="form-group">
+                <label for="email_id">Email:</label>
+                <input type="email" name="email_input" id="email_id" placeholder="Input Email">
+            </div>
+            <fieldset>
+                <legend>Jenis Kelamin</legend>
+                <div>
+                    <input type="radio" name="jk_input" id="pria" value="Pria">
+                    <label for="pria">Pria</label>
+                </div>
+                <div>
+                    <input type="radio" name="jk_input" id="wanita" value="Wanita">
+                    <label for="wanita">Wanita</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Hobi</legend>
+                <div>
+                    <input type="checkbox" name="hobi_input" id="renang" value="Renang">
+                    <label for="renang">Renang</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="hobi_input" id="bersepeda" value="Bersepeda">
+                    <label for="bersepeda">Bersepeda</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="hobi_input" id="memancing" value="Memancing">
+                    <label for="memancing">Memancing</label>
+                </div>
+            </fieldset>
+            <div class="form-group">
+                <label for="jp_id">Jenjang Pendidikan:</label>
+                <select name="jp_input" id="jp_id">
+                    <option value="" selected>------Pilih------</option>
+                    <option value="D3">Tamat D3</option>
+                    <option value="S1">Tamat S1</option>
+                    <option value="S2">Tamat S2</option>
+                    <option value="S3">Tamat S3</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="kritik_saran">Kritik &amp; Saran:</label>
+                <textarea id="kritik_saran" name="kritik_saran" rows="5"></textarea>
+            </div>
+            <div class="form-actions">
+                <button type="reset" class="btn-cancel">Cancel</button>
+                <button type="submit" class="btn-submit">Submit</button>
+            </div>
+        </form>
+    </section>
+
+    <section>
+        <h3>List of Property</h3>
+        <ol type="1">
+            <li>Indoor
+                <ul type="circle"><li>Sofa</li></ul>
+                <ul type="disc"><li>Tanaman Hias</li></ul>
+                <ul type="square"><li>Lampu Baca</li></ul>
+                <ul type="none"><li>Rak Buku</li></ul>
+            </li>
+            <li>Outdoor
+                <ol type="A"><li>Payung Pantai</li></ol>
+                <ol type="a"><li>Ayunan</li></ol>
+                <ol type="I"><li>Kursi Taman</li></ol>
+                <ol type="i"><li>Lampu Taman</li></ol>
+            </li>
+        </ol>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 30 Nov 2026, 18.04.05
+    Author     : andit
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 16px;
+}
+
+/* 1. Judul utama rata tengah */
+h1 {
+    text-align: center;
+}
+
+/* 2. Tabel lebih rapi */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #999999;
+    padding: 10px 14px;
+    text-align: center;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* 3. Baris model terbaik (selektor id, hanya satu elemen) */
+#baris-terbaik {
+    background-color: lightgreen;
+    font-weight: bold;
+}
+
+/* 4. Kata "terbaik" pada kesimpulan (elemen inline, tidak memecah baris) */
+.sorot {
+    background-color: yellow;
+    font-style: italic;
+}
+
+/* 5. Kotak form */
+.kotak-form {
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.isian {
+    margin-bottom: 12px;
+}
+
+.isian label {
+    display: inline-block;
+    min-width: 110px;
+}
+
+fieldset {
+    margin-bottom: 12px;
+}
+
+.tombol button {
+    padding: 6px 16px;
+    margin-right: 8px;
+}
